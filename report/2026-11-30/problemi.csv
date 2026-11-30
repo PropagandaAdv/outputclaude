@@ -1,0 +1,2 @@
+sito,tipo,priorita,stato,categoria,url,descrizione,prova,fix_suggerito
+(tutti),n/a,ALTO,confermato,routine,,QA non eseguito: egress di rete bloccato dal proxy,HTTP 403 connect_rejected su docs.google.com e domini clienti,Abilitare accesso di rete completo all'ambiente della routine
