@@ -1,0 +1,57 @@
+.elementor-kit-5{--e-global-color-primary:#0D296D;--e-global-color-secondary:#FFFFFF;--e-global-color-text:#000000;--e-global-color-accent:#E31E24;--e-global-color-c039be4:#F4F4F4;--e-global-color-8b7226d:#111B4F;--e-global-typography-primary-font-family:"Playfair Display";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Playfair Display";--e-global-typography-secondary-font-weight:300;--e-global-typography-text-font-family:"IBM Plex Sans Condensed";--e-global-typography-text-font-weight:300;--e-global-typography-accent-font-family:"IBM Plex Sans Condensed";--e-global-typography-accent-font-weight:600;color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );}.elementor-kit-5 e-page-transition{background-color:#FFBC7D;}.elementor-kit-5 p{margin-block-end:10px;}.elementor-kit-5 h1{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-weight:var( --e-global-typography-primary-font-weight );}.elementor-kit-5 button,.elementor-kit-5 input[type="button"],.elementor-kit-5 input[type="submit"],.elementor-kit-5 .elementor-button{font-family:"IBM Plex Sans Condensed", Sans-serif;font-size:20px;font-weight:600;text-transform:uppercase;border-style:none;border-radius:999px 999px 999px 999px;padding:15px 30px 15px 30px;}.elementor-kit-5 img{border-radius:0px 0px 0px 0px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;--container-default-padding-top:0px;--container-default-padding-right:0px;--container-default-padding-bottom:0px;--container-default-padding-left:0px;}.elementor-widget:not(:last-child){--kit-widget-spacing:0px;}.elementor-element{--widgets-spacing:0px 0px;--widgets-spacing-row:0px;--widgets-spacing-column:0px;}{}h1.entry-title{display:var(--page-title-display);}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}
+/* Start custom CSS */.cornice-rossa img,
+img.cornice-rossa {
+  --offset: clamp(12px, 4vw, 30px);
+
+  display: block;
+  width: calc(100% - var(--offset));
+  max-width: calc(100% - var(--offset));
+  height: auto;
+  margin: var(--offset) 0 0 var(--offset);
+  box-shadow: calc(var(--offset) * 1) calc(var(--offset) * 1) 0 0 #e30613;
+    margin-bottom:15px;
+    margin-left:-1px;
+}
+
+
+.cornice-rossa2 img,
+img.cornice-rossa2 {
+  --offset: clamp(12px, 4vw, 30px);
+
+  display: block;
+  width: calc(100% - var(--offset));
+  max-width: calc(100% - var(--offset));
+  height: auto;
+  margin: var(--offset) 0 0 var(--offset);
+  box-shadow: calc(var(--offset) * -1) calc(var(--offset) * -1) 0 0 #e30613;
+  margin-top:30px;
+}
+
+
+.elementor-kit-5 ul {
+  list-style-position: outside;
+  padding-left: 0.8em;
+  margin-left: 0;
+  margin-bottom: 0px;
+}
+
+.elementor-kit-5 ul li {
+  padding-left: 0.3em;
+  text-indent: 0;
+  margin-bottom: 8px;
+}
+
+
+.elementor-kit-5 ol {
+  list-style-type: decimal;
+  list-style-position: outside;
+  padding-left: 1.2em;
+  margin-left: 0;
+  margin-bottom: 0;
+}
+
+.elementor-kit-5 ol li {
+  padding-left: 0.3em;
+  text-indent: 0;
+  margin-bottom: 8px;
+}/* End custom CSS */

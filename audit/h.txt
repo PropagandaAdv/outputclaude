@@ -1,0 +1,23 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+date: Tue, 01 Dec 2026 08:55:56 GMT
+server: Apache
+x-powered-by: PHP/8.4.28
+x-robots-tag: noindex
+x-content-type-options: nosniff
+access-control-expose-headers: X-WP-Total, X-WP-TotalPages, Link
+access-control-allow-headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type
+x-wp-total: 144
+x-wp-totalpages: 2
+link: <https://cemis-sistemi.propagandaadv.com/wp-json/wp/v2/media?per_page=100&_fields=id%2Cslug%2Cmime_type%2Cmedia_details%2Csource_url&page=2>; rel="next"
+allow: GET
+cache-control: max-age=0
+expires: Tue, 01 Dec 2026 08:55:56 GMT
+content-type: application/json; charset=UTF-8
+vary: Origin,Accept-Encoding, x-is-ai-bot
+x-varnish: 225411382
+age: 0
+via: 1.1 webcache2 (Varnish/trunk)
+accept-ranges: bytes
+

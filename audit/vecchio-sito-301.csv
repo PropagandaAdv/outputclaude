@@ -1,0 +1,17 @@
+url_vecchio,url_nuovo_proposto,nota
+/home/,/,
+/chi-siamo/,/chi-siamo/,slug invariato
+/servizi-offerti/,/servizi/,
+/rivelazione-incendi/,/settori/rivelazione-incendi/,
+/rivelazione-e-allarme-incendi-rivelazione-gas/,/settori/rivelazione-incendi/,da confermare: unisce incendi e gas; gas ha pagina propria nel nuovo sito
+/evac-e-diffusione-sonora/,/settori/evac-diffusione-sonora/,
+/antintrusione/,/settori/antintrusione/,
+/videosorveglianza-2/,/settori/videosorveglianza/,
+/controllo-accessi/,/settori/controllo-accessi/,
+/cablaggio-strutturato/,/settori/networking-cablaggio-strutturato/,
+/prodotti/,/servizi/,nessun equivalente: da decidere
+/staff/,/chi-siamo/team/,
+/certificazioni/,/abilitazioni/,solo se si cambia slug
+/referenze/,/referenze/,slug invariato
+/ricerca-personale/,/ricerca-personale/,slug invariato
+/contatti/,/contatti/,slug invariato

@@ -1,0 +1,161 @@
+{
+ "home": {
+  "widgets": {
+   "nav-menu.default": 2,
+   "button.default": 19,
+   "theme-site-logo.default": 4,
+   "icon.default": 5,
+   "heading.default": 27,
+   "video.default": 3,
+   "text-editor.default": 19,
+   "counter.default": 4,
+   "image.default": 15,
+   "divider.default": 2,
+   "nested-carousel.default": 1,
+   "testimonial-carousel.default": 1,
+   "form.default": 1,
+   "google_maps.default": 1
+  },
+  "elements": 179,
+  "img_tags": 19,
+  "uploads": 45,
+  "video": 5
+ },
+ "servizi": {
+  "widgets": {
+   "nav-menu.default": 2,
+   "button.default": 10,
+   "theme-site-logo.default": 4,
+   "icon.default": 1,
+   "heading.default": 9,
+   "text-editor.default": 9,
+   "image.default": 7,
+   "form.default": 1,
+   "google_maps.default": 1
+  },
+  "elements": 83,
+  "img_tags": 11,
+  "uploads": 47,
+  "video": 0
+ },
+ "settori": {
+  "widgets": {
+   "nav-menu.default": 2,
+   "button.default": 10,
+   "theme-site-logo.default": 4,
+   "icon.default": 1,
+   "heading.default": 9,
+   "text-editor.default": 11,
+   "image.default": 6,
+   "form.default": 1,
+   "google_maps.default": 1
+  },
+  "elements": 87,
+  "img_tags": 10,
+  "uploads": 44,
+  "video": 0
+ },
+ "referenze": {
+  "widgets": {
+   "nav-menu.default": 2,
+   "button.default": 4,
+   "theme-site-logo.default": 4,
+   "icon.default": 1,
+   "heading.default": 75,
+   "text-editor.default": 3,
+   "nested-carousel.default": 16,
+   "image.default": 64,
+   "form.default": 1,
+   "google_maps.default": 1
+  },
+  "elements": 324,
+  "img_tags": 68,
+  "uploads": 196,
+  "video": 0
+ },
+ "galleria": {
+  "widgets": {
+   "nav-menu.default": 2,
+   "button.default": 4,
+   "theme-site-logo.default": 4,
+   "icon.default": 1,
+   "heading.default": 2,
+   "text-editor.default": 2,
+   "image-gallery.default": 1,
+   "image.default": 1
+  },
+  "elements": 30,
+  "img_tags": 25,
+  "uploads": 128,
+  "video": 0
+ },
+ "chi-siamo": {
+  "widgets": {
+   "nav-menu.default": 2,
+   "button.default": 7,
+   "theme-site-logo.default": 4,
+   "icon.default": 1,
+   "heading.default": 8,
+   "text-editor.default": 10,
+   "image.default": 6,
+   "menu-anchor.default": 1,
+   "divider.default": 1,
+   "form.default": 1,
+   "google_maps.default": 1
+  },
+  "elements": 82,
+  "img_tags": 10,
+  "uploads": 39,
+  "video": 0
+ },
+ "certificazioni": {
+  "widgets": {
+   "nav-menu.default": 2,
+   "button.default": 4,
+   "theme-site-logo.default": 4,
+   "icon.default": 1,
+   "heading.default": 9,
+   "text-editor.default": 9,
+   "image.default": 7,
+   "form.default": 1,
+   "google_maps.default": 1
+  },
+  "elements": 77,
+  "img_tags": 11,
+  "uploads": 47,
+  "video": 0
+ },
+ "ricerca-personale": {
+  "widgets": {
+   "nav-menu.default": 2,
+   "button.default": 5,
+   "theme-site-logo.default": 4,
+   "icon.default": 1,
+   "heading.default": 9,
+   "text-editor.default": 6,
+   "image.default": 1,
+   "form.default": 1
+  },
+  "elements": 47,
+  "img_tags": 5,
+  "uploads": 17,
+  "video": 0
+ },
+ "contatti": {
+  "widgets": {
+   "nav-menu.default": 2,
+   "button.default": 3,
+   "theme-site-logo.default": 4,
+   "icon.default": 1,
+   "heading.default": 1,
+   "text-editor.default": 3,
+   "image.default": 1,
+   "form.default": 1,
+   "google_maps.default": 1
+  },
+  "elements": 32,
+  "img_tags": 5,
+  "uploads": 14,
+  "video": 0
+ }
+}

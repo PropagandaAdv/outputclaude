@@ -1,0 +1,1874 @@
+{
+ "home": {
+  "title": "",
+  "h1": 1,
+  "buttons": 19,
+  "redButtons": 18,
+  "headings": 30,
+  "serifHeadings": 1,
+  "redElements": 28,
+  "sticky": false,
+  "height": 10298,
+  "hdrPos": "static",
+  "imgs": [
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/Raggruppa-244.jpg",
+    "w": 650,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/11/logo_comes.png",
+    "w": 380,
+    "h": 181,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/11/new_logo_cea_small.jpg",
+    "w": 243,
+    "h": 55,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/11/logotagline-1024x929.png",
+    "w": 800,
+    "h": 725,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/11/proteo-logo.png",
+    "w": 257,
+    "h": 61,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/11/full-dark.png",
+    "w": 220,
+    "h": 60,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/hero-left-shape-3-1-743x1024.png",
+    "w": 743,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/hero-left-shape-3-1-743x1024.png",
+    "w": 743,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image53.png",
+    "w": 680,
+    "h": 453,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image52-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image57.jpg",
+    "w": 600,
+    "h": 320,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image56-1024x393.jpg",
+    "w": 800,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image53.png",
+    "w": 680,
+    "h": 453,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image52-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image57.jpg",
+    "w": 600,
+    "h": 320,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image56-1024x393.jpg",
+    "w": 800,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image53.png",
+    "w": 680,
+    "h": 453,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image52-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image57.jpg",
+    "w": 600,
+    "h": 320,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image56-1024x393.jpg",
+    "w": 800,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/Raggruppa-243-e1781020361272.jpg",
+    "w": 611,
+    "h": 678,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/hero-left-shape-3-1-743x1024.png",
+    "w": 743,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/hero-left-shape-3-1-743x1024.png",
+    "w": 743,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   }
+  ]
+ },
+ "servizi": {
+  "title": "Servizi",
+  "h1": 2,
+  "buttons": 10,
+  "redButtons": 10,
+  "headings": 9,
+  "serifHeadings": 8,
+  "redElements": 23,
+  "sticky": false,
+  "height": 7819,
+  "hdrPos": "static",
+  "imgs": [
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_15_43-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/hero-left-shape-3-1-743x1024.png",
+    "w": 743,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_17_27-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_19_08-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_20_59-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_24_39-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/Gemini_Generated_Image_dm6lbddm6lbddm6l-1024x572.png",
+    "w": 800,
+    "h": 446,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   }
+  ]
+ },
+ "settori": {
+  "title": "Settori di competenza",
+  "h1": 2,
+  "buttons": 10,
+  "redButtons": 10,
+  "headings": 9,
+  "serifHeadings": 8,
+  "redElements": 23,
+  "sticky": false,
+  "height": 9384,
+  "hdrPos": "static",
+  "imgs": [
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_50_43-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_53_45-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_57_14-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_58_44-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-10_00_10-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-10_02_35-1024x1024.webp",
+    "w": 0,
+    "h": 0,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   }
+  ]
+ },
+ "referenze": {
+  "title": "Referenze",
+  "h1": 2,
+  "buttons": 4,
+  "redButtons": 4,
+  "headings": 199,
+  "serifHeadings": 198,
+  "redElements": 21,
+  "sticky": false,
+  "height": 9632,
+  "hdrPos": "static",
+  "imgs": [
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image9.jpg",
+    "w": 800,
+    "h": 508,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image10.png",
+    "w": 680,
+    "h": 510,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image11.png",
+    "w": 800,
+    "h": 456,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image12-1024x636.jpg",
+    "w": 800,
+    "h": 496,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image9.jpg",
+    "w": 800,
+    "h": 508,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image10.png",
+    "w": 680,
+    "h": 510,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image11.png",
+    "w": 800,
+    "h": 456,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image12-1024x636.jpg",
+    "w": 800,
+    "h": 496,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image9.jpg",
+    "w": 800,
+    "h": 508,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image10.png",
+    "w": 680,
+    "h": 510,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image11.png",
+    "w": 800,
+    "h": 456,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image12-1024x636.jpg",
+    "w": 800,
+    "h": 496,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image3-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image4.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image5-1024x768.jpg",
+    "w": 800,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image8-1024x682.jpg",
+    "w": 800,
+    "h": 532,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image3-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image4.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image5-1024x768.jpg",
+    "w": 800,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image8-1024x682.jpg",
+    "w": 800,
+    "h": 532,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image3-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image4.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image5-1024x768.jpg",
+    "w": 800,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image8-1024x682.jpg",
+    "w": 800,
+    "h": 532,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image28-1024x717.jpg",
+    "w": 800,
+    "h": 560,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image29.jpg",
+    "w": 440,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image30-1024x732.png",
+    "w": 800,
+    "h": 571,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image31.png",
+    "w": 509,
+    "h": 360,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image28-1024x717.jpg",
+    "w": 800,
+    "h": 560,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image29.jpg",
+    "w": 440,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image30-1024x732.png",
+    "w": 800,
+    "h": 571,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image31.png",
+    "w": 509,
+    "h": 360,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image28-1024x717.jpg",
+    "w": 800,
+    "h": 560,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image29.jpg",
+    "w": 440,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image30-1024x732.png",
+    "w": 800,
+    "h": 571,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image31.png",
+    "w": 509,
+    "h": 360,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image24-1024x1024.jpg",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image25-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image26.jpg",
+    "w": 800,
+    "h": 599,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image27-1024x682.jpg",
+    "w": 800,
+    "h": 532,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image24-1024x1024.jpg",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image25-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image26.jpg",
+    "w": 800,
+    "h": 599,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image27-1024x682.jpg",
+    "w": 800,
+    "h": 532,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image24-1024x1024.jpg",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image25-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image26.jpg",
+    "w": 800,
+    "h": 599,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image27-1024x682.jpg",
+    "w": 800,
+    "h": 532,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image49.jpg",
+    "w": 800,
+    "h": 531,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image50-1024x683.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image21.jpg",
+    "w": 500,
+    "h": 500,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image23.jpg",
+    "w": 800,
+    "h": 528,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image49.jpg",
+    "w": 800,
+    "h": 531,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image50-1024x683.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image21.jpg",
+    "w": 500,
+    "h": 500,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image23.jpg",
+    "w": 800,
+    "h": 528,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image49.jpg",
+    "w": 800,
+    "h": 531,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image50-1024x683.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image21.jpg",
+    "w": 500,
+    "h": 500,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image23.jpg",
+    "w": 800,
+    "h": 528,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image43-1024x493.jpg",
+    "w": 800,
+    "h": 385,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image45.png",
+    "w": 643,
+    "h": 356,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image47-1024x654.png",
+    "w": 800,
+    "h": 510,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image48.jpg",
+    "w": 799,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image43-1024x493.jpg",
+    "w": 800,
+    "h": 385,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image45.png",
+    "w": 643,
+    "h": 356,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image47-1024x654.png",
+    "w": 800,
+    "h": 510,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image48.jpg",
+    "w": 799,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image43-1024x493.jpg",
+    "w": 800,
+    "h": 385,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image45.png",
+    "w": 643,
+    "h": 356,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image47-1024x654.png",
+    "w": 800,
+    "h": 510,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image48.jpg",
+    "w": 799,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image62.png",
+    "w": 756,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image37.jpg",
+    "w": 636,
+    "h": 575,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image39.jpg",
+    "w": 800,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image41.jpg",
+    "w": 600,
+    "h": 399,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image62.png",
+    "w": 756,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image37.jpg",
+    "w": 636,
+    "h": 575,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image39.jpg",
+    "w": 800,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image41.jpg",
+    "w": 600,
+    "h": 399,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image62.png",
+    "w": 756,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image37.jpg",
+    "w": 636,
+    "h": 575,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image39.jpg",
+    "w": 800,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image41.jpg",
+    "w": 600,
+    "h": 399,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image72.jpg",
+    "w": 640,
+    "h": 480,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image73.jpg",
+    "w": 750,
+    "h": 750,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image69.jpg",
+    "w": 788,
+    "h": 280,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image74.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image72.jpg",
+    "w": 640,
+    "h": 480,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image73.jpg",
+    "w": 750,
+    "h": 750,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image69.jpg",
+    "w": 788,
+    "h": 280,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image74.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image72.jpg",
+    "w": 640,
+    "h": 480,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image73.jpg",
+    "w": 750,
+    "h": 750,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image69.jpg",
+    "w": 788,
+    "h": 280,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image74.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image65.jpg",
+    "w": 640,
+    "h": 480,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image66.jpg",
+    "w": 800,
+    "h": 587,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image68-1024x740.jpg",
+    "w": 800,
+    "h": 578,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image70.png",
+    "w": 680,
+    "h": 382,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image65.jpg",
+    "w": 640,
+    "h": 480,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image66.jpg",
+    "w": 800,
+    "h": 587,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image68-1024x740.jpg",
+    "w": 800,
+    "h": 578,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image70.png",
+    "w": 680,
+    "h": 382,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image65.jpg",
+    "w": 640,
+    "h": 480,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image66.jpg",
+    "w": 800,
+    "h": 587,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image68-1024x740.jpg",
+    "w": 800,
+    "h": 578,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image70.png",
+    "w": 680,
+    "h": 382,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image60.jpg",
+    "w": 680,
+    "h": 272,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image64.jpg",
+    "w": 576,
+    "h": 226,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image61-1024x683.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image63.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image60.jpg",
+    "w": 680,
+    "h": 272,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image64.jpg",
+    "w": 576,
+    "h": 226,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image61-1024x683.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image63.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image60.jpg",
+    "w": 680,
+    "h": 272,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image64.jpg",
+    "w": 576,
+    "h": 226,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image61-1024x683.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image63.jpg",
+    "w": 800,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image53.png",
+    "w": 680,
+    "h": 453,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image52-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image57.jpg",
+    "w": 600,
+    "h": 320,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image56-1024x393.jpg",
+    "w": 800,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image53.png",
+    "w": 680,
+    "h": 453,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image52-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image57.jpg",
+    "w": 600,
+    "h": 320,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image56-1024x393.jpg",
+    "w": 800,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image53.png",
+    "w": 680,
+    "h": 453,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image52-1024x576.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image57.jpg",
+    "w": 600,
+    "h": 320,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image56-1024x393.jpg",
+    "w": 800,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image58.png",
+    "w": 709,
+    "h": 469,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image30-1024x732.png",
+    "w": 800,
+    "h": 571,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image62.png",
+    "w": 756,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image12-1024x636.jpg",
+    "w": 800,
+    "h": 496,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image58.png",
+    "w": 709,
+    "h": 469,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image30-1024x732.png",
+    "w": 800,
+    "h": 571,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image62.png",
+    "w": 756,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image12-1024x636.jpg",
+    "w": 800,
+    "h": 496,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image58.png",
+    "w": 709,
+    "h": 469,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image30-1024x732.png",
+    "w": 800,
+    "h": 571,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image62.png",
+    "w": 756,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image12-1024x636.jpg",
+    "w": 800,
+    "h": 496,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image67.jpg",
+    "w": 600,
+    "h": 315,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image69.jpg",
+    "w": 788,
+    "h": 280,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image71.jpg",
+    "w": 800,
+    "h": 534,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image54.png",
+    "w": 713,
+    "h": 417,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image67.jpg",
+    "w": 600,
+    "h": 315,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image69.jpg",
+    "w": 788,
+    "h": 280,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image71.jpg",
+    "w": 800,
+    "h": 534,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image54.png",
+    "w": 713,
+    "h": 417,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image67.jpg",
+    "w": 600,
+    "h": 315,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image69.jpg",
+    "w": 788,
+    "h": 280,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image71.jpg",
+    "w": 800,
+    "h": 534,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image54.png",
+    "w": 713,
+    "h": 417,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image34.jpg",
+    "w": 800,
+    "h": 575,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image36-1024x673.jpg",
+    "w": 800,
+    "h": 525,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image38.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image40-1024x768.jpg",
+    "w": 800,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image34.jpg",
+    "w": 800,
+    "h": 575,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image36-1024x673.jpg",
+    "w": 800,
+    "h": 525,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image38.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image40-1024x768.jpg",
+    "w": 800,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image34.jpg",
+    "w": 800,
+    "h": 575,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image36-1024x673.jpg",
+    "w": 800,
+    "h": 525,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image38.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image40-1024x768.jpg",
+    "w": 800,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image42.jpg",
+    "w": 530,
+    "h": 245,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image44.png",
+    "w": 768,
+    "h": 961,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image46.jpg",
+    "w": 194,
+    "h": 259,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/DIA-Targa-1024x768.jpeg",
+    "w": 800,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image42.jpg",
+    "w": 530,
+    "h": 245,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image44.png",
+    "w": 768,
+    "h": 961,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image46.jpg",
+    "w": 194,
+    "h": 259,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/DIA-Targa-1024x768.jpeg",
+    "w": 800,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image42.jpg",
+    "w": 530,
+    "h": 245,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image44.png",
+    "w": 768,
+    "h": 961,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image46.jpg",
+    "w": 194,
+    "h": 259,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/DIA-Targa-1024x768.jpeg",
+    "w": 800,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image32.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image33.jpg",
+    "w": 640,
+    "h": 413,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image19.png",
+    "w": 649,
+    "h": 482,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image20.png",
+    "w": 757,
+    "h": 496,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image32.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image33.jpg",
+    "w": 640,
+    "h": 413,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image19.png",
+    "w": 649,
+    "h": 482,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image20.png",
+    "w": 757,
+    "h": 496,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image32.jpg",
+    "w": 800,
+    "h": 450,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image33.jpg",
+    "w": 640,
+    "h": 413,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image19.png",
+    "w": 649,
+    "h": 482,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/07/image20.png",
+    "w": 757,
+    "h": 496,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   }
+  ]
+ },
+ "galleria": {
+  "title": "Galleria",
+  "h1": 1,
+  "buttons": 3,
+  "redButtons": 3,
+  "headings": 2,
+  "serifHeadings": 2,
+  "redElements": 15,
+  "sticky": false,
+  "height": 2760,
+  "hdrPos": "static",
+  "imgs": [
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20200707150636-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20200707150930-225x300.jpg",
+    "w": 225,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20201027103654-225x300.jpg",
+    "w": 225,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20201120132500-225x300.jpg",
+    "w": 225,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20201120132537-225x300.jpg",
+    "w": 225,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20210420191544-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20210729160509-225x300.jpg",
+    "w": 225,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20210729160525-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20210729160902-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20210806115701-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20210806121636-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20211126125552-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20220216134535-225x300.jpg",
+    "w": 225,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20220316115056-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG_20240314_160526-225x300.jpg",
+    "w": 225,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20200707141459-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20200707141522-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20200707141601-225x300.jpg",
+    "w": 225,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20200707141731-300x225.jpg",
+    "w": 300,
+    "h": 225,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/10/IMG20200707150132-1-225x300.jpg",
+    "w": 225,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/hero-left-shape-3-1-743x1024.png",
+    "w": 743,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   }
+  ]
+ },
+ "chi_siamo": {
+  "title": "Chi siamo",
+  "h1": 2,
+  "buttons": 7,
+  "redButtons": 7,
+  "headings": 8,
+  "serifHeadings": 7,
+  "redElements": 20,
+  "sticky": false,
+  "height": 7716,
+  "hdrPos": "static",
+  "imgs": [
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/Raggruppa-243-e1781020361272.jpg",
+    "w": 611,
+    "h": 678,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/hero-left-shape-3-1-743x1024.png",
+    "w": 743,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-9-giu-2026-17_15_25-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/132b2a6a-5913-431b-b53f-6467009d6200-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/41625201-94f2-4520-9409-0c67d08b7bf1-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/74cc9000-ba8f-4246-90ff-1747c9287cf7-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   }
+  ]
+ },
+ "certificazioni": {
+  "title": "Certificazioni",
+  "h1": 2,
+  "buttons": 4,
+  "redButtons": 4,
+  "headings": 9,
+  "serifHeadings": 8,
+  "redElements": 17,
+  "sticky": false,
+  "height": 6844,
+  "hdrPos": "static",
+  "imgs": [
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_28_10-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/hero-left-shape-3-1-743x1024.png",
+    "w": 743,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_31_22-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/9893b53a-03bf-4ab4-b121-6fd888881e69-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_33_54-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_35_30-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/06/ChatGPT-Image-10-giu-2026-09_38_52-1024x1024.webp",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   }
+  ]
+ },
+ "ricerca_personale": {
+  "title": "Ricerca Personale",
+  "h1": 1,
+  "buttons": 5,
+  "redButtons": 5,
+  "headings": 8,
+  "serifHeadings": 8,
+  "redElements": 28,
+  "sticky": false,
+  "height": 2734,
+  "hdrPos": "static",
+  "imgs": [
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/04/hero-left-shape-3-1-743x1024.png",
+    "w": 743,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   }
+  ]
+ },
+ "contatti": {
+  "title": "Contatti",
+  "h1": 1,
+  "buttons": 3,
+  "redButtons": 3,
+  "headings": 1,
+  "serifHeadings": 1,
+  "redElements": 13,
+  "sticky": false,
+  "height": 2007,
+  "hdrPos": "static",
+  "imgs": [
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   },
+   {
+    "src": "https://usercontent.one/wp/cemis-sistemi.propagandaadv.com/wp-content/uploads/2026/02/logo-cemis-ok.png",
+    "w": 708,
+    "h": 806,
+    "alt": ""
+   }
+  ]
+ }
+}

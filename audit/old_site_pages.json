@@ -1,0 +1,172 @@
+[
+ {
+  "id": 467,
+  "slug": "ricerca-personale",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/ricerca-personale/",
+  "title": {
+   "rendered": "Ricerca Personale"
+  },
+  "parent": 0
+ },
+ {
+  "id": 416,
+  "slug": "rivelazione-e-allarme-incendi-rivelazione-gas",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/rivelazione-e-allarme-incendi-rivelazione-gas/",
+  "title": {
+   "rendered": "Rivelazione e allarme incendi, rivelazione gas"
+  },
+  "parent": 0
+ },
+ {
+  "id": 398,
+  "slug": "cablaggio-strutturato",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/cablaggio-strutturato/",
+  "title": {
+   "rendered": "Cablaggio Strutturato"
+  },
+  "parent": 0
+ },
+ {
+  "id": 382,
+  "slug": "controllo-accessi",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/controllo-accessi/",
+  "title": {
+   "rendered": "Controllo Accessi"
+  },
+  "parent": 0
+ },
+ {
+  "id": 363,
+  "slug": "videosorveglianza-2",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/videosorveglianza-2/",
+  "title": {
+   "rendered": "Videosorveglianza"
+  },
+  "parent": 0
+ },
+ {
+  "id": 342,
+  "slug": "antintrusione",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/antintrusione/",
+  "title": {
+   "rendered": "Antintrusione"
+  },
+  "parent": 0
+ },
+ {
+  "id": 323,
+  "slug": "evac-e-diffusione-sonora",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/evac-e-diffusione-sonora/",
+  "title": {
+   "rendered": "EVAC e Diffusione Sonora"
+  },
+  "parent": 0
+ },
+ {
+  "id": 301,
+  "slug": "certificazioni",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/certificazioni/",
+  "title": {
+   "rendered": "Certificazioni"
+  },
+  "parent": 0
+ },
+ {
+  "id": 206,
+  "slug": "referenze",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/referenze/",
+  "title": {
+   "rendered": "Referenze"
+  },
+  "parent": 0
+ },
+ {
+  "id": 178,
+  "slug": "staff",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/staff/",
+  "title": {
+   "rendered": "Staff"
+  },
+  "parent": 0
+ },
+ {
+  "id": 109,
+  "slug": "servizi-offerti",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/servizi-offerti/",
+  "title": {
+   "rendered": "Servizi offerti"
+  },
+  "parent": 0
+ },
+ {
+  "id": 2,
+  "slug": "sample-page",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/sample-page/",
+  "title": {
+   "rendered": "Sample Page"
+  },
+  "parent": 0
+ },
+ {
+  "id": 22,
+  "slug": "rivelazione-incendi",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/rivelazione-incendi/",
+  "title": {
+   "rendered": "Rivelazione incendi"
+  },
+  "parent": 0
+ },
+ {
+  "id": 20,
+  "slug": "prodotti",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/prodotti/",
+  "title": {
+   "rendered": "I nostri prodotti"
+  },
+  "parent": 0
+ },
+ {
+  "id": 18,
+  "slug": "contatti",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/contatti/",
+  "title": {
+   "rendered": "Contatti"
+  },
+  "parent": 0
+ },
+ {
+  "id": 16,
+  "slug": "chi-siamo",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/chi-siamo/",
+  "title": {
+   "rendered": "Chi siamo"
+  },
+  "parent": 0
+ },
+ {
+  "id": 68,
+  "slug": "home",
+  "status": "publish",
+  "link": "https://cemis-sistemi.it/",
+  "title": {
+   "rendered": "Home"
+  },
+  "parent": 0
+ }
+]

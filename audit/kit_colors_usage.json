@@ -1,0 +1,110 @@
+{
+ "home": {
+  "post": 13,
+  "hex_red": 0,
+  "global_accent_refs": 0,
+  "global_color_refs": 0,
+  "hex_colors_total": 16,
+  "local_font_family_decls": 0,
+  "playfair": 1
+ },
+ "servizi": {
+  "post": 146,
+  "hex_red": 0,
+  "global_accent_refs": 11,
+  "global_color_refs": 55,
+  "hex_colors_total": 16,
+  "local_font_family_decls": 25,
+  "playfair": 8
+ },
+ "settori": {
+  "post": 195,
+  "hex_red": 0,
+  "global_accent_refs": 11,
+  "global_color_refs": 58,
+  "hex_colors_total": 16,
+  "local_font_family_decls": 27,
+  "playfair": 8
+ },
+ "referenze": {
+  "post": 227,
+  "hex_red": 4,
+  "global_accent_refs": 11,
+  "global_color_refs": 31,
+  "hex_colors_total": 88,
+  "local_font_family_decls": 79,
+  "playfair": 70
+ },
+ "galleria": {
+  "post": 756,
+  "hex_red": 0,
+  "global_accent_refs": 4,
+  "global_color_refs": 17,
+  "hex_colors_total": 0,
+  "local_font_family_decls": 5,
+  "playfair": 2
+ },
+ "chi-siamo": {
+  "post": 184,
+  "hex_red": 0,
+  "global_accent_refs": 11,
+  "global_color_refs": 54,
+  "hex_colors_total": 19,
+  "local_font_family_decls": 22,
+  "playfair": 7
+ },
+ "certificazioni": {
+  "post": 172,
+  "hex_red": 0,
+  "global_accent_refs": 11,
+  "global_color_refs": 43,
+  "hex_colors_total": 16,
+  "local_font_family_decls": 19,
+  "playfair": 8
+ },
+ "ricerca-personale": {
+  "post": 251,
+  "hex_red": 0,
+  "global_accent_refs": 13,
+  "global_color_refs": 43,
+  "hex_colors_total": 16,
+  "local_font_family_decls": 17,
+  "playfair": 8
+ },
+ "contatti": {
+  "post": 326,
+  "hex_red": 0,
+  "global_accent_refs": 10,
+  "global_color_refs": 27,
+  "hex_colors_total": 16,
+  "local_font_family_decls": 4,
+  "playfair": 1
+ },
+ "tpl278": {
+  "post": 278,
+  "hex_red": 0,
+  "global_accent_refs": 12,
+  "global_color_refs": 21,
+  "hex_colors_total": 4,
+  "local_font_family_decls": 3,
+  "playfair": 0
+ },
+ "tpl256": {
+  "post": 256,
+  "hex_red": 0,
+  "global_accent_refs": 20,
+  "global_color_refs": 33,
+  "hex_colors_total": 6,
+  "local_font_family_decls": 3,
+  "playfair": 0
+ },
+ "tpl406": {
+  "post": 406,
+  "hex_red": 0,
+  "global_accent_refs": 0,
+  "global_color_refs": 7,
+  "hex_colors_total": 0,
+  "local_font_family_decls": 1,
+  "playfair": 0
+ }
+}
