@@ -1,0 +1,300 @@
+{
+ "1": [
+  {
+   "id": "605b54a749fea00001230456",
+   "fn": "Andreea",
+   "ln_obf": "Ca***e",
+   "title": "Digital Marketing Manager",
+   "tipo": "fallback_marketing",
+   "has_email": true
+  }
+ ],
+ "3": [
+  {
+   "id": "61e7aa43e96c340001f73a26",
+   "fn": "Luigi",
+   "ln_obf": "Ma***i",
+   "title": "Managing Partner",
+   "tipo": "titolare",
+   "has_email": false
+  }
+ ],
+ "10": [
+  {
+   "id": "66f64d59fec61800016a012c",
+   "fn": "Sofoklis",
+   "ln_obf": "Ha***s",
+   "title": "Managing Director",
+   "tipo": "vertice",
+   "has_email": true
+  },
+  {
+   "id": "626a2b26ab9a2b00019e64da",
+   "fn": "Mounir",
+   "ln_obf": "Ch***b",
+   "title": "General Manager",
+   "tipo": "vertice",
+   "has_email": true
+  },
+  {
+   "id": "5ff0bcdf905f7500012956e6",
+   "fn": "Simonetta",
+   "ln_obf": "Ma***o",
+   "title": "Marketing",
+   "tipo": "fallback_marketing",
+   "has_email": true
+  }
+ ],
+ "13": [
+  {
+   "id": "63fc843ec583600001f9589c",
+   "fn": "Giancarlo",
+   "ln_obf": "Fe***i",
+   "title": "Owner",
+   "tipo": "titolare",
+   "has_email": false
+  },
+  {
+   "id": "66f6480ce766b20001b1e758",
+   "fn": "Paola",
+   "ln_obf": "Fe***i",
+   "title": "President",
+   "tipo": "vertice",
+   "has_email": true
+  },
+  {
+   "id": "5e87524f50f10100014dc644",
+   "fn": "Alessia",
+   "ln_obf": "Am***i",
+   "title": "Marketing & Communication Lead",
+   "tipo": "fallback_marketing",
+   "has_email": true
+  }
+ ],
+ "15": [
+  {
+   "id": "66f539f1b3f05a00016a1a02",
+   "fn": "Riccardo",
+   "ln_obf": "Do***n",
+   "title": "Founder & CEO of H-farm",
+   "tipo": "titolare",
+   "has_email": true
+  },
+  {
+   "id": "60febcf476f9e60001262f42",
+   "fn": "Umberto",
+   "ln_obf": "Ba***o",
+   "title": "Co-Founder",
+   "tipo": "titolare",
+   "has_email": false
+  }
+ ],
+ "16": [
+  {
+   "id": "64ec3de52f411d00012783b2",
+   "fn": "Luca",
+   "ln_obf": "Mi***e",
+   "title": "Communications & Press Office",
+   "tipo": "fallback_marketing",
+   "has_email": true
+  }
+ ],
+ "18": [
+  {
+   "id": "6ab03de8ae7ff00001c063e7",
+   "fn": "Fabio",
+   "ln_obf": "Ve***a",
+   "title": "CEO",
+   "tipo": "vertice",
+   "has_email": true
+  }
+ ],
+ "25": [
+  {
+   "id": "54a5252e7468692cf0e5ac80",
+   "fn": "Paolo",
+   "ln_obf": "Fa***o",
+   "title": "Founding Member",
+   "tipo": "titolare",
+   "has_email": true
+  }
+ ],
+ "21": [
+  {
+   "id": "632313f557a7b800011e68ac",
+   "fn": "Stefano",
+   "ln_obf": "Ve***i",
+   "title": "Entrepreneur",
+   "tipo": "titolare",
+   "has_email": false
+  }
+ ],
+ "26": [
+  {
+   "id": "66ee82c0c312320001bfb538",
+   "fn": "Roberto",
+   "ln_obf": "Be***i",
+   "title": "Founder & CEO",
+   "tipo": "titolare",
+   "has_email": true
+  },
+  {
+   "id": "55bef7fb73696478055d2500",
+   "fn": "Lucio",
+   "ln_obf": "Ca***i",
+   "title": "Partner",
+   "tipo": "vertice",
+   "has_email": false
+  }
+ ],
+ "28": [
+  {
+   "id": "66f6b7b7a2fa5900016ce07d",
+   "fn": "Cristiano",
+   "ln_obf": "Ba***a",
+   "title": "CEO and President",
+   "tipo": "vertice",
+   "has_email": true
+  }
+ ],
+ "29": [
+  {
+   "id": "57e01b45a6da980b53e40344",
+   "fn": "Massimiliano",
+   "ln_obf": "Br***a",
+   "title": "Managing Director",
+   "tipo": "vertice",
+   "has_email": false
+  }
+ ],
+ "30": [
+  {
+   "id": "66fd285f6d51660001bbeabe",
+   "fn": "Elide",
+   "ln_obf": "Ba***a",
+   "title": "Public Relations Communications Manager",
+   "tipo": "fallback_marketing",
+   "has_email": true
+  }
+ ],
+ "32": [
+  {
+   "id": "60b094a3a46c8400016e5912",
+   "fn": "Sergio",
+   "ln_obf": "Lo***i",
+   "title": "General Manager",
+   "tipo": "vertice",
+   "has_email": true
+  },
+  {
+   "id": "60b094518eda5d0001786e32",
+   "fn": "Rudi",
+   "ln_obf": "Ma***i",
+   "title": "Vice Direttore Generale",
+   "tipo": "vertice",
+   "has_email": true
+  },
+  {
+   "id": "54a45d9d7468693442acd041",
+   "fn": "Vito",
+   "ln_obf": "Va***a",
+   "title": "Marketing Manager",
+   "tipo": "fallback_marketing",
+   "has_email": true
+  }
+ ],
+ "35": [
+  {
+   "id": "63eafa3e9782ad0001060253",
+   "fn": "Giulietta",
+   "ln_obf": "Mc***k",
+   "title": "Managing Director",
+   "tipo": "vertice",
+   "has_email": true
+  },
+  {
+   "id": "5fd61761bf290e00010223ce",
+   "fn": "Riccardo",
+   "ln_obf": "St***i",
+   "title": "Group Chief Operating Officer General Manager",
+   "tipo": "vertice",
+   "has_email": true
+  },
+  {
+   "id": "60ee974ddac5ed00013b22f1",
+   "fn": "Federica",
+   "ln_obf": "La***i",
+   "title": "Marketing & Communication Manager",
+   "tipo": "fallback_marketing",
+   "has_email": true
+  }
+ ],
+ "36": [
+  {
+   "id": "5f72fc35367a97000170b9ab",
+   "fn": "Daniela",
+   "ln_obf": "Bi***o",
+   "title": "CEO",
+   "tipo": "vertice",
+   "has_email": true
+  }
+ ],
+ "37": [
+  {
+   "id": "5fa4299ea46811000137b0f3",
+   "fn": "Ettore",
+   "ln_obf": "Be***i",
+   "title": "Direttore Marketing & Comunicazione",
+   "tipo": "fallback_marketing",
+   "has_email": true
+  }
+ ],
+ "39": [
+  {
+   "id": "66fbf43e3acb6100013c2fed",
+   "fn": "Raffaele",
+   "ln_obf": "Ce***i",
+   "title": "General Manager",
+   "tipo": "vertice",
+   "has_email": true
+  }
+ ],
+ "40": [
+  {
+   "id": "66f231e316ff4a000114243f",
+   "fn": "Luca",
+   "ln_obf": "Ne***i",
+   "title": "Chief Executive Officer",
+   "tipo": "vertice",
+   "has_email": true
+  }
+ ],
+ "43": [
+  {
+   "id": "54a3121a7468693cdd7b3b52",
+   "fn": "Laura",
+   "ln_obf": "Gh***i",
+   "title": "General Manager",
+   "tipo": "vertice",
+   "has_email": true
+  },
+  {
+   "id": "5f9008f411d1760001dc461b",
+   "fn": "Simone",
+   "ln_obf": "St***i",
+   "title": "Sales & Marketing Director - Italy & Malta",
+   "tipo": "fallback_marketing",
+   "has_email": true
+  }
+ ],
+ "44": [
+  {
+   "id": "60dad8a9118be900013192ce",
+   "fn": "Alessandro",
+   "ln_obf": "Bo***e",
+   "title": "CEO",
+   "tipo": "vertice",
+   "has_email": true
+  }
+ ]
+}

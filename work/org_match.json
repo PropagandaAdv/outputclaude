@@ -1,0 +1,158 @@
+{
+ "match": {
+  "1": [
+   "556970c4736964257d712e00",
+   "pixartprinting.com",
+   "Dominio report errato (pixelprinting.it); Apollo: Pixartprinting - a Cimpress Company"
+  ],
+  "3": [
+   "54a127af69702d979c98a200",
+   "pressfitting.it",
+   "Apollo usa pressfitting.it; report eurotubieuropa.com"
+  ],
+  "6": [
+   "5da507b1552fec00014d7364",
+   "ricco.it",
+   ""
+  ],
+  "9": [
+   "5e5646f718c0cb0001d1cf68",
+   "copysystem.net",
+   ""
+  ],
+  "10": [
+   "5f4233afd5afe10001f988d1",
+   "caprari.com",
+   ""
+  ],
+  "13": [
+   "5a9eb30fa6da98d98c6f452b",
+   "tecnoferrari.it",
+   ""
+  ],
+  "15": [
+   "5f49a3f087485f0001e17ff7",
+   "h-farm.com",
+   "Dominio report errato (dove-si-va.com)"
+  ],
+  "16": [
+   "54a1272869702d9b8bb05e00",
+   "umana.it",
+   ""
+  ],
+  "17": [
+   "68faf07f95f4060001474e89",
+   "aeroportoverona.it",
+   "Dominio assente nel report; trovato su Apollo"
+  ],
+  "18": [
+   "5e57a1271e1aa100014bee98",
+   "getby.it",
+   "Apollo: GetBy Internet e Voce (brand di Tecno General)"
+  ],
+  "20": [
+   "612ba9e2ef117f000186946a",
+   "etigraphitalia.it",
+   ""
+  ],
+  "21": [
+   "5c1ecae5a3ae6155ccafe5d7",
+   "tosoniauto.it",
+   ""
+  ],
+  "22": [
+   "6048e6e52b84d40001562bb3",
+   "sielei.it",
+   ""
+  ],
+  "25": [
+   "5ed68376f1812100015f6b14",
+   "exenetsrl.it",
+   ""
+  ],
+  "26": [
+   "559203a873696418f6991a00",
+   "coretech.it",
+   ""
+  ],
+  "28": [
+   "5569a31f73696425eea57100",
+   "rudyproject.com",
+   ""
+  ],
+  "29": [
+   "5edefc3fd463c60001c42ef7",
+   "ccllabel.com",
+   ""
+  ],
+  "30": [
+   "54a1299269702d979c45be01",
+   "fratellirossetti.com",
+   ""
+  ],
+  "31": [
+   "66f3b8a0bb2dcb0001c5b567",
+   "salesianiverona.it",
+   ""
+  ],
+  "32": [
+   "5ed0b42d1ab6c500014b1b2c",
+   "elfispa.it",
+   ""
+  ],
+  "34": [
+   "671398e0fa504e00018e076c",
+   "ideeurbane.it",
+   "Dominio assente nel report; trovato su Apollo"
+  ],
+  "35": [
+   "62569efc47519100ddcdb0a3",
+   "dolcegabbana.com",
+   ""
+  ],
+  "36": [
+   "56e66e27f3e5bb0236004434",
+   "legnotre.com",
+   ""
+  ],
+  "37": [
+   "54a1285969702d8eebc05701",
+   "immergas.com",
+   ""
+  ],
+  "38": [
+   "5e57c89b5e3c2600014cdf31",
+   "bormawachs.com",
+   "B.p.s. S.r.l. = Borma Wachs"
+  ],
+  "39": [
+   "556d26d47369641217c39b00",
+   "paresa.it",
+   ""
+  ],
+  "40": [
+   "56da64f0f3e5bb704a00347b",
+   "bifire.it",
+   ""
+  ],
+  "43": [
+   "57c4d0e7a6da986a1f1834a5",
+   "regus.com",
+   "Organizzazione globale Regus; filtrare persone in Italia"
+  ],
+  "44": [
+   "5f451faeea884f000132218d",
+   "myfamily.it",
+   ""
+  ]
+ },
+ "non_trovate": {
+  "8": "Fastnet S.r.l. (Ancona): nessun match coerente su Apollo",
+  "11": "Tecmo S.r.l.: solo match ambigui (tecmo.it senza conferma Milano)",
+  "19": "IAL FVG: non trovata su Apollo",
+  "24": "Rome Italy Explora: non trovata",
+  "33": "Teoma Società Cooperativa: nessun match coerente",
+  "41": "Green Energy For Steel: non trovata",
+  "42": "Bimbo QSR Italia: solo match globale bimboqsr.com non verificabile"
+ }
+}
