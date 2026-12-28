@@ -9,7 +9,7 @@ Nell'ambiente cloud della routine "Verifica siti" impostare l'accesso di rete co
 Documentazione: https://code.claude.com/docs/en/claude-code-on-the-web
 
 ## Script
-`qa.mjs` è pronto (`npm i && node qa.mjs`). Provato solo su un sito locale di prova: SSL, redirect, www e sitemap con contenuto non sono ancora stati verificati su un sito vero. Il certificato SSL viene letto con una connessione diretta: dietro il proxy di questo ambiente potrebbe non funzionare.
+`qa.mjs` è pronto (`npm i && node qa.mjs`). Provato solo su un sito locale di prova: SSL, redirect, www e sitemap con contenuto non sono ancora stati verificati su un sito vero. Dietro il proxy di questo ambiente cloud SSL (inclusa la scadenza) e redirect http→https non sono misurabili: lo script li elenca tra i non eseguiti. Per averli va eseguito da una macchina con accesso diretto.
 
 ## Controlli non eseguiti
 Tutti (sezioni 1–6) su tutti i siti, per il blocco di rete.

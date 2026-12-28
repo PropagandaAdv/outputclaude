@@ -6,6 +6,13 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import tls from 'node:tls';
 
+const PROXY = process.env.HTTPS_PROXY;
+// Il fetch di Node ignora HTTPS_PROXY senza questa variabile, da impostare prima dell'avvio
+if (PROXY && !process.env.NODE_USE_ENV_PROXY) {
+  const { spawnSync } = await import('node:child_process');
+  process.exit(spawnSync(process.execPath, process.argv.slice(1), { stdio: 'inherit', env: { ...process.env, NODE_USE_ENV_PROXY: '1' } }).status ?? 1);
+}
+
 const SHEET = 'https://docs.google.com/spreadsheets/d/10A7LDpsEuJ-2xaF6jDy6LNh8Z5Ilsj_mabJKrBIjHBA/export?format=csv';
 const FALLBACK = `bortesicalzature.it nicfruit.it centromedicoreggiolo.it foroniivan.com hotelmarinatorridelbenaco.it
 mantuaginexperience.com reggiolofactory.it ristorantehoteloldriver.com agrilombricolturaterraviva.it studioiaquinto.it
@@ -188,8 +195,9 @@ async function auditSite(browser, home, skipped) {
   if (main.ttfb > 4000) add('MEDIO', 'prestazioni', main.final, 'TTFB oltre 4 s', main.ttfb + ' ms', 'Cache / hosting');
 
   if (!local) {
-    const bare = domain, variants = [`http://${bare}/`];
-    if (!staging && bare.split('.').length === 2) variants.push(`http://www.${bare}/`, `https://www.${bare}/`, `https://${bare}/`);
+    // dietro proxy: niente http in chiaro e il certificato visto è quello del proxy
+    const bare = domain, variants = PROXY ? [] : [`http://${bare}/`];
+    if (!staging && bare.split('.').length === 2) variants.push(...(PROXY ? [] : [`http://www.${bare}/`]), `https://www.${bare}/`, `https://${bare}/`);
     for (const v of variants) {
       try {
         const c = await chain(v), f = new URL(c.final);
@@ -197,7 +205,8 @@ async function auditSite(browser, home, skipped) {
         else if (f.hostname !== finalUrl.hostname && f.hostname.replace(/^www\./, '') === bare) add('BASSO', 'www', v, 'www e non-www non coerenti', `${v} → ${c.final}; homepage su ${main.final}`, 'Redirect 301 verso un solo host');
       } catch (e) { add('MEDIO', 'www/http', v, 'Variante non raggiungibile', errText(e.cause || e), 'Configurare DNS/redirect e certificato', false); }
     }
-    const cert = await certificate(finalUrl.hostname);
+    if (PROXY) skip('SSL e redirect http→https', 'esecuzione dietro proxy: non misurabili');
+    const cert = PROXY ? {} : await certificate(finalUrl.hostname);
     if (cert.to) {
       const days = Math.floor((new Date(cert.to) - Date.now()) / 864e5);
       site.ssl = `${new Date(cert.to).toISOString().slice(0, 10)} (${days} gg)`;
@@ -359,6 +368,7 @@ async function auditSite(browser, home, skipped) {
   for (const [href, info] of links) {
     const [clean, frag] = href.split('#');
     let status, why = '';
+    if (PROXY && clean.startsWith('http:')) { skip('link ' + clean, 'http in chiaro non supportato dal proxy'); continue; }
     if (pages.has(clean)) status = 200;
     else try {
       await throttle(clean);
@@ -417,7 +427,7 @@ const IMPACT = {
 await fs.mkdir(OUT, { recursive: true });
 const skipped = [];
 const list = await siteList(skipped);
-const browser = await chromium.launch(process.env.HTTPS_PROXY ? { proxy: { server: process.env.HTTPS_PROXY } } : {});
+const browser = await chromium.launch(PROXY ? { proxy: { server: PROXY, bypass: 'localhost,127.0.0.1' } } : {});
 const sites = [];
 let next = 0;
 await Promise.all(Array.from({ length: 3 }, async () => {
